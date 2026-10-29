@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffedf4" />
+  <title>Happy Birthday, Liki! ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Birthday page home">
+      <span class="brand-icon">✦</span> a little magic for Liki
+    </a>
+    <button class="sound-button" id="soundButton" type="button" aria-pressed="false">
+      <span id="soundIcon">♫</span> <span id="soundLabel">A little surprise</span>
+    </button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow"><span class="tiny-star">✧</span> TODAY IS ALL ABOUT YOU <span class="tiny-star">✧</span></div>
+      <h1>Happy Birthday,<br /><span class="name">Liki</span><span class="pink-dot">!</span></h1>
+      <p class="hero-copy">A whole new chapter, a thousand little joys,<br class="desktop-break" /> and all the beautiful things your heart deserves.</p>
+
+      <div class="cake-wrap" aria-label="Birthday cake illustration">
+        <div class="cake-glow"></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"><span class="icing drip-one"></span><span class="icing drip-two"></span><span class="icing drip-three"></span></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+        <span class="cake-sparkle sparkle-a">✦</span><span class="cake-sparkle sparkle-b">✧</span>
+      </div>
+
+      <button class="primary-button" id="celebrateButton" type="button">
+        Make a birthday wish <span aria-hidden="true">↗</span>
+      </button>
+      <div class="scroll-note">SCROLL FOR YOUR LITTLE SURPRISE <span>↓</span></div>
+    </section>
+
+    <section class="message-section" id="surprise">
+      <div class="section-label">A NOTE JUST FOR YOU</div>
+      <article class="letter-card">
+        <div class="letter-icon">💌</div>
+        <h2>Dear Liki,</h2>
+        <p>May your days be filled with laughter that comes from the heart, people who make you feel loved, and dreams that keep getting bigger.</p>
+        <p>You deserve the kind of happiness that stays—not just today, but in every little moment of the year ahead.</p>
+        <p class="letter-signoff">Keep shining, birthday girl. <span>♡</span></p>
+      </article>
+    </section>
+
+    <section class="wishes-section">
+      <div class="section-label">YOUR WISHES, UNWRAPPED</div>
+      <h2>Three things I’m wishing for you</h2>
+      <div class="wish-grid">
+        <article class="wish-card">
+          <div class="wish-emoji">🌷</div>
+          <h3>Soft moments</h3>
+          <p>Peaceful mornings, cozy evenings, and little reasons to smile every day.</p>
+        </article>
+        <article class="wish-card">
+          <div class="wish-emoji">✨</div>
+          <h3>Big dreams</h3>
+          <p>The courage to chase what you love—and the joy of seeing it come true.</p>
+        </article>
+        <article class="wish-card">
+          <div class="wish-emoji">💖</div>
+          <h3>Real love</h3>
+          <p>People who celebrate you, support you, and remind you how special you are.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="finale">
+      <div class="finale-stars">✦　✧　✦</div>
+      <h2>Here’s to your<br /><span>most beautiful year yet.</span></h2>
+      <p>Happy Birthday, Liki. Make a wish—then go make it happen. 💫</p>
+      <button class="secondary-button" id="againButton" type="button">Celebrate again ♡</button>
+    </section>
+  </main>
+
+  <footer>Made with <span>♥</span> and a little extra magic for Liki</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Your wish is on its way ✨</div>
+</body>
+</html>
